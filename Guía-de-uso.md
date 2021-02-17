@@ -10,4 +10,4 @@ finalizar con el comando `Hail HYDRA`
 
 ![](https://assets.entrepreneur.com/content/3x2/2000/20180522183800-gary.png)
 
-[¿Quieres Unirte?](Pruebas de Selección)
+[¿Quieres unirte?](Pruebas de Selección)
