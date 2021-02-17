@@ -4,6 +4,7 @@
 2.Verficar que no sea de DC
 
 3.Adorar al dios caracol supremo Gary
+
 finalizar con el comando `Hail HYDRA`
 
 
